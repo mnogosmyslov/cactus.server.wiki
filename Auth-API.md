@@ -16,3 +16,5 @@
 
 To check authorization, send GET request to [http://localhost:8080/server/api/authentication/check]
 ![](https://monosnap.com/file/rf6dAmOEZRKpVCoJfkwVOauvpUTGxN.png)
+
+**IMPORTANT!** When user logging out he must be unauthorized from the server. To unauthorize a user use the same link as for the authorization, but with **DELETE** HTTP request **without** username and passwords fields attached to it.
